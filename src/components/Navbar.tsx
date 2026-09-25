@@ -10,7 +10,6 @@ export function Navbar() {
     const navItems = [
         { href: '/', label: content.nav.home },
         { href: '/portfolio', label: content.nav.portfolio },
-        { href: '/tools', label: 'Mjete' },
         { href: '/about', label: content.nav.about },
     ];
 

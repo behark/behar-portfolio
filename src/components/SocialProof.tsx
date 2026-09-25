@@ -10,20 +10,22 @@ export function SocialProof() {
     });
 
     const badges = [
-        { name: 'Projekte të realizuara', icon: FiTarget, count: '200+' },
-        { name: 'Vite përvojë', icon: FiZap, count: '5+' },
-        { name: 'Klientë të kënaqur', icon: FiSmile, count: '100%' },
-        { name: 'Uptime i garantuar', icon: FiStar, count: '99.9%' },
+        { name: 'Projekte të ndërtuara', icon: FiTarget, count: '100+' },
+        { name: 'Vite duke ndërtuar (nga 2023)', icon: FiZap, count: '3+' },
+        { name: 'Faqe live për klientë', icon: FiSmile, count: '9' },
+        { name: 'Shtete ku kam klientë', icon: FiStar, count: '3' },
     ];
 
     const clients = [
-        'Hotel Parliament',
-        'Kristal Optika',
-        'Gelato Cake House',
-        'Horse Club Ranch',
-        'Fish & Mediterranean House',
-        'Mangall Restaurant',
-        'Best Western Hotel',
+        'Kiilto & Loisto — Helsinki',
+        'Luigi Taxi — Wiener Neustadt',
+        'GentleCutx',
+        'Istanbul Restaurant — Wels',
+        'Mia Mon — Schlierbach',
+        'A Aluminium',
+        'Xhela — Mitrovicë',
+        'Auto Ani Pjesë',
+        'Kroi Auto Center',
     ];
 
     return (

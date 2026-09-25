@@ -2,6 +2,7 @@ import { Navbar } from '@/components/Navbar';
 import { Hero } from '@/components/Hero';
 import { Benefits } from '@/components/Benefits';
 import { SocialProof } from '@/components/SocialProof';
+import { CaseStudy } from '@/components/CaseStudy';
 import { ProcessSection } from '@/components/ProcessSection';
 import { Pricing } from '@/components/Pricing';
 import { BookingSection } from '@/components/BookingSection';
@@ -15,6 +16,7 @@ export default function Home() {
         <Hero />
         <Benefits />
         <SocialProof />
+        <CaseStudy />
         <ProcessSection />
         <Pricing />
         <BookingSection />

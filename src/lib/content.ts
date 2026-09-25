@@ -33,10 +33,10 @@ export const content = {
       }
     },
     stats: {
-      clients: '200+',
-      clientsLabel: 'Projekte të realizuara',
-      revenue: '50+',
-      revenueLabel: 'Klientë aktivë',
+      clients: '100+',
+      clientsLabel: 'Projekte të ndërtuara (GitHub)',
+      revenue: '9',
+      revenueLabel: 'Faqe live për klientë',
       customers: '99.9%',
       customersLabel: 'Uptime i garantuar'
     }
@@ -48,7 +48,7 @@ export const content = {
     projects: [
       {
         title: 'Platforma Web për Biznese Lokale',
-        description: 'Zhvilluam mbi 200 faqe web profesionale për biznese në tërë Kosovën — restorante, hotele, klinika, agjenci dhe më shumë.',
+        description: 'Faqe web dhe sisteme rezervimi për biznese në Kosovë, Austri dhe Finlandë — lavazh, taksi, berber, restorante, auto-sallon dhe prodhim.',
         before: {
           title: 'SFIDA:',
           points: ['• Biznese pa prezencë online', '• Humbje e klientëve dixhitalë', '• Pamundësi e rezervimeve online']
@@ -57,7 +57,7 @@ export const content = {
           title: 'ZGJIDHJA:',
           points: ['• Faqe profesionale responsive', '• Integrim me Google Maps & SEO', '• Sisteme kontakti dhe rezervimesh']
         },
-        result: 'REZULTAT: 200+ faqe të lansuara, mesatarisht +35% klientë të rinj',
+        result: 'REZULTAT: 9 faqe live sot — kiiltoloisto.fi, taxiluigi.at, gentlecutx.com, istanbulrestaurant.at, miamon.at, aluminium2016.com, autoxhela.com, pjese.aniautosallon.com, kroiautocenter.fi',
         url: 'https://webpro-demos-kosovo.vercel.app'
       },
       {
@@ -134,22 +134,23 @@ export const content = {
     plans: [
       {
         name: 'BAZË',
-        price: '€350',
+        price: '€200',
         features: [
-          'Faqe web responsive (1-3 faqe)',
-          'Dizajn profesional modern',
-          'Optimizim SEO bazik',
+          'Faqe një-faqëshe, gati për 48 orë',
+          'Profil Google Maps i rregulluar',
+          'Buton WhatsApp & telefon',
           'Certifikatë SSL e përfshirë',
-          'Hostim 1 vit i përfshirë'
+          'E shpejtë në telefon'
         ]
       },
       {
         name: 'PROFESIONAL',
-        price: '€800',
+        price: '€700',
         popular: 'MË I KËRKUARI',
         features: [
           'Faqe web e plotë (5-10 faqe)',
-          'Sistem kontakti & rezervimesh',
+          'Rezervime online si te kiiltoloisto.fi',
+          'Konfirmim automatik me WhatsApp & email',
           'Optimizim i plotë SEO',
           'Integrim Google Maps & Analytics',
           'Mirëmbajtje 3 muaj e përfshirë',
@@ -165,29 +166,29 @@ export const content = {
           'Integrime me API të jashtme',
           'Dashboard administrativ',
           'Mirëmbajtje 12 muaj',
-          'SLA me kohe reagimi të garantuar'
+          'Mirëmbajtje me përparësi'
         ]
       }
     ]
   },
 
-  // Testimonials
+  // Testimonials — vetëm punë e verifikueshme, pa citate të shpikura
   testimonials: {
-    title: 'Referenca nga Klientët',
+    title: 'Punë e verifikueshme',
     items: [
       {
-        text: 'Apex Agency na realizoi faqen brenda javës. Profesionalizëm i lartë dhe komunikim i shkëlqyer gjatë tërë procesit.',
-        author: 'Hotel Parliament — Prishtinë',
+        text: 'Lavazh në Helsinki: klientët rezervojnë online dhe konfirmimi shkon automatikisht me WhatsApp dhe email. Live rreth një vit — hapeni dhe provojeni vetë: kiiltoloisto.fi',
+        author: 'Kiilto & Loisto — Helsinki, Finlandë',
         stars: 5
       },
       {
-        text: 'Zgjidhja dixhitale që na ofruan na kurseu kohë dhe solli klientë të rinj. E rekomandoj pa hezitim.',
-        author: 'Kristal Optika — Prishtinë',
+        text: 'Taksi në Austri: faqe dygjuhëshe DE/EN me llogaritje automatike të çmimit sipas distancës — taxiluigi.at',
+        author: 'Luigi Taxi — Wiener Neustadt, Austri',
         stars: 5
       },
       {
-        text: 'Ekip serioz që e kupton nevojën e biznesit. Faqja jonë tani duket profesionale dhe funksionon perfekt.',
-        author: 'Gelato Cake House — Kosovë',
+        text: 'Restorante, prodhim dhe auto-shërbime në Austri dhe Kosovë: istanbulrestaurant.at, miamon.at, aluminium2016.com, autoxhela.com',
+        author: '9 faqe live për klientë',
         stars: 5
       }
     ]

@@ -134,10 +134,15 @@ export function ContactPageContent() {
             // Add your key to .env.local as NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY
             const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
 
-            // Check if API key is configured
+            // No email service configured: hand the message over to WhatsApp
+            // instead of failing, so the enquiry still reaches Behar.
             if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
-                setError(true);
-                console.error('Web3Forms API key not configured. Please add NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY to .env.local');
+                const waText = encodeURIComponent(
+                    `Përshëndetje Behar,\n\nEmri: ${formData.name}\nEmail: ${formData.email}\nTel: ${formData.phone}\n\n${formData.message}`
+                );
+                window.open(`https://wa.me/38349333019?text=${waText}`, '_blank', 'noopener');
+                setSubmitted(true);
+                setFormData({ name: '', email: '', phone: '', message: '' });
                 return;
             }
 

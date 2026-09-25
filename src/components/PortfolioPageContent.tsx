@@ -37,7 +37,7 @@ export function PortfolioPageContent() {
                         {projects.map((project, index) => (
                             <div
                                 key={project.id}
-                                className={`project-card bg-white dark:bg-gray-900 rounded-xl shadow-sm overflow-hidden card-hover border border-gray-200 dark:border-gray-700 ${inView ? 'animate-fadeIn' : ''}`}
+                                className={`project-card flex flex-col h-full bg-white dark:bg-gray-900 rounded-xl shadow-sm overflow-hidden card-hover border border-gray-200 dark:border-gray-700 ${inView ? 'animate-fadeIn' : ''}`}
                                 style={{ animationDelay: `${index * 0.1}s` }}
                             >
                                 <div className="relative aspect-[16/10] overflow-hidden bg-gray-900">
@@ -61,7 +61,7 @@ export function PortfolioPageContent() {
                                                     src={imageSrc}
                                                     alt={`${project.title} - ${project.description}`}
                                                     fill
-                                                    className="object-cover object-center scale-[1.06]"
+                                                    className="object-cover object-top"
                                                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                                                     loading={index < 3 ? "eager" : "lazy"}
                                                     onLoad={() => {
@@ -82,7 +82,7 @@ export function PortfolioPageContent() {
                                                 <div 
                                                     className="absolute inset-0"
                                                     style={{
-                                                        background: 'linear-gradient(to top, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.08))',
+                                                        background: 'linear-gradient(to top, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0))',
                                                     }}
                                                 />
                                             </>

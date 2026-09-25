@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import { ContactPageContent } from '@/components/ContactPageContent';
 
 export const metadata: Metadata = {
-    title: 'Kontakt | Behar Kabashi - Web Design Profesional',
+    title: 'Kontakt | Apex Agency — Zhvillim Web & IT',
     description:
-        'Na kontaktoni për një konsultim falas rreth webfaqes suaj dhe si mund të sjellim më shumë klientë për biznesin tuaj.',
+        'Kontaktoni Apex Agency për oferta, bashkëpunime dhe zgjidhje dixhitale për biznesin tuaj.',
 };
 
 export default function Contact() {
