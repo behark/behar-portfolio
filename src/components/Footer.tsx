@@ -8,7 +8,7 @@ export function Footer() {
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div className="grid md:grid-cols-4 gap-8">
                     <div>
-                        <h3 className="text-xl font-bold mb-4">Apex Agency</h3>
+                        <h3 className="text-xl font-bold mb-4">Behar Kabashi</h3>
                         <p className="text-gray-400">
                             Agjenci dixhitale në Kosovë — faqe web, marketing dixhital & menaxhim i rrjeteve sociale.
                         </p>
@@ -87,13 +87,19 @@ export function Footer() {
                 </div>
 
                 <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-                    <p>&copy; {new Date().getFullYear()} Apex Agency. Të gjitha të drejtat e rezervuara.</p>
+                    <p>&copy; {new Date().getFullYear()} Behar Kabashi. Të gjitha të drejtat e rezervuara.</p>
                     <div className="flex justify-center gap-6 mt-3 text-sm">
                         <Link href="/privacy" className="hover:text-white transition-colors">Privatësia</Link>
                         <Link href="/terms" className="hover:text-white transition-colors">Kushtet</Link>
                         <Link href="/cookies" className="hover:text-white transition-colors">Cookies</Link>
                     </div>
                 </div>
+            </div>
+            <div className="mx-auto max-w-7xl px-4 pb-8 text-center text-sm">
+                <span className="text-gray-500 dark:text-gray-400">Për biznesin tuaj: </span>
+                <a href="/lavazh" className="text-blue-600 dark:text-blue-400 hover:underline mx-2">Lavazhe</a>
+                <a href="/berber" className="text-blue-600 dark:text-blue-400 hover:underline mx-2">Berberë &amp; sallone</a>
+                <a href="/restorant" className="text-blue-600 dark:text-blue-400 hover:underline mx-2">Restorante</a>
             </div>
         </footer>
     );

@@ -19,22 +19,22 @@ const ogImage = process.env.NEXT_PUBLIC_SITE_URL
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Apex Agency — Zhvillim Web & IT | Kosovë",
+  title: "Behar Kabashi — Zhvillues Web & Automatizime | Kosovë",
   description: "Agjenci profesionale e zhvillimit web dhe zgjidhjeve IT për institucione, komuna dhe biznese në Kosovë. Teknologji moderne, dorëzim i shpejtë.",
-  keywords: ["web development", "IT services", "Kosovo", "website", "institucione", "komuna", "Apex Agency", "zhvillim web"],
-  authors: [{ name: "Apex Agency" }],
+  keywords: ["web development", "IT services", "Kosovo", "website", "institucione", "komuna", "Behar Kabashi", "zhvillim web"],
+  authors: [{ name: "Behar Kabashi" }],
   openGraph: {
-    title: "Apex Agency — Zhvillim Web & IT | Kosovë",
+    title: "Behar Kabashi — Zhvillues Web & Automatizime | Kosovë",
     description: "Agjenci profesionale e zhvillimit web dhe zgjidhjeve IT për institucione, komuna dhe biznese në Kosovë.",
     type: "website",
     locale: "sq_AL",
-    siteName: "Apex Agency",
+    siteName: "Behar Kabashi",
     images: [
       {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: "Apex Agency — Zhvillim Web & IT | Kosovë",
+        alt: "Behar Kabashi — Zhvillues Web & Automatizime | Kosovë",
       },
     ],
   },
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Apex Agency — Zhvillim Web & IT | Kosovë",
+    title: "Behar Kabashi — Zhvillues Web & Automatizime | Kosovë",
     description: "Agjenci profesionale e zhvillimit web dhe zgjidhjeve IT për institucione, komuna dhe biznese në Kosovë.",
     images: [
       ogImage

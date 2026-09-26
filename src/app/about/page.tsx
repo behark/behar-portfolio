@@ -5,9 +5,9 @@ import { Footer } from '@/components/Footer';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'Rreth Nesh | Apex Agency — Zhvillim Web & IT',
+    title: 'Rreth Nesh | Behar Kabashi — Zhvillim Web & IT',
     description:
-        'Apex Agency — agjenci e specializuar në zhvillim web dhe zgjidhje IT për biznese dhe institucione në Kosovë.',
+        'Behar Kabashi — agjenci e specializuar në zhvillim web dhe zgjidhje IT për biznese dhe institucione në Kosovë.',
 };
 
 export default function About() {
@@ -26,6 +26,21 @@ export default function About() {
 
                         <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
                             <div>
+                                <div className="mb-8 flex items-center gap-5">
+                                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                                    <img
+                                        src="/images/behar.webp"
+                                        alt="Behar Kabashi, zhvillues full-stack, Mitrovicë"
+                                        width={128}
+                                        height={128}
+                                        className="w-32 h-32 rounded-2xl object-cover shadow-lg border border-gray-200 dark:border-gray-700"
+                                    />
+                                    <div>
+                                        <p className="text-lg font-bold text-gray-900 dark:text-white">Behar Kabashi</p>
+                                        <p className="text-gray-600 dark:text-gray-400">Zhvillues full-stack · Mitrovicë, Kosovë</p>
+                                        <p className="text-sm text-gray-500 dark:text-gray-500 mt-1">9 faqe live për klientë · nga 2023</p>
+                                    </div>
+                                </div>
                                 <p className="text-lg text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
                                     {content.about.description}
                                 </p>

@@ -18,11 +18,12 @@ export function Navbar() {
             <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div className="flex justify-between items-center h-16">
                     <div className="flex items-center space-x-4">
-                        <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
-                            <span className="text-white font-bold text-xl">A</span>
-                        </div>
+                        <Link href="/" aria-label="Apex — ballina" className="shrink-0">
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img src="/logo-apex.svg" alt="Apex" width={40} height={40} className="w-10 h-10 rounded-lg" />
+                        </Link>
                         <Link href="/" className="text-xl font-bold text-gray-900 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
-                            Apex Agency
+                            Behar Kabashi
                         </Link>
                     </div>
 
@@ -39,6 +40,11 @@ export function Navbar() {
                         <Link href="/contact" className="btn-primary text-sm">
                             {content.nav.contact}
                         </Link>
+                        <span className="flex items-center gap-2 text-sm font-medium pl-2 border-l border-gray-300 dark:border-gray-700">
+                            <span className="text-blue-600 dark:text-blue-400">SQ</span>
+                            <a href="/de" className="text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400">DE</a>
+                            <a href="/en" className="text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400">EN</a>
+                        </span>
                         <ThemeToggle />
                     </div>
 

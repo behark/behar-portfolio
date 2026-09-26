@@ -1,4 +1,4 @@
-// Albanian content for Apex Agency professional website
+// Albanian content for Behar Kabashi professional website
 export const content = {
   // Navigation
   nav: {
@@ -11,8 +11,8 @@ export const content = {
   // Homepage
   home: {
     hero: {
-      title: 'Agjenci Profesionale e Zhvillimit Web & IT',
-      subtitle: 'Zhvillojmë zgjidhje dixhitale për institucione, komuna dhe biznese në Kosovë. Teknologji moderne, dorëzim i shpejtë, cilësi e lartë.',
+      title: 'Faqe me rezervime online për biznese — gati brenda javës',
+      subtitle: 'Klientët rezervojnë vetë, konfirmimi shkon automatikisht me WhatsApp dhe email. Ndërtoj faqe që sjellin klientë — jo vetëm që duken bukur.',
       cta: 'Shihni Projektet',
       ctaSecondary: 'Kërkoni Ofertë'
     },
@@ -93,9 +93,9 @@ export const content = {
 
   // About
   about: {
-    title: 'Rreth Apex Agency',
-    description: 'Apex Agency është agjenci e specializuar në zhvillim web, dizajn dixhital dhe zgjidhje IT për sektorin publik dhe privat në Kosovë. E regjistruar në ARBK me aktivitete primare në programim kompjuterik (62.01), dizajn (74.10), publicitet (73.11) dhe hostim (63.11).',
-    mission: 'Misioni ynë është dixhitalizimi i bizneseve dhe institucioneve në Kosovë përmes teknologjive moderne, me fokus në cilësi, siguri dhe efikasitet.',
+    title: 'Rreth Behar Kabashi',
+    description: 'Jam Behar Kabashi, zhvillues full-stack nga Mitrovica. Ndërtoj nga viti 2023 dhe sot kam nëntë faqe live për klientë në Kosovë, Austri dhe Finlandë — lavazh, taksi, berber, restorante, prodhim dhe auto-sallone. Punoj vetë nga brief-i deri te dorëzimi: dizajni, kodi, domeni, hostimi dhe rregullimet pas lansimit. Biznes i regjistruar në ARBK (programim kompjuterik 62.01, dizajn 74.10, publicitet 73.11, hostim 63.11).',
+    mission: 'Puna ime nuk është vetëm faqe që duken bukur — është sisteme që i kursejnë kohë pronarit: rezervime online, konfirmime automatike me WhatsApp dhe email, dhe gjëra që punojnë pa u prishur. Përveç faqeve, mbaj tetë shërbime Python 24/7 në serverin tim Linux. Punoj i asistuar nga AI (Claude Code) çdo ditë dhe e testoj vetë çdo gjë para se ta dorëzoj.',
     values: [
       'Profesionalizëm dhe cilësi e lartë teknike',
       'Dorëzim brenda afatit të dakorduar',
@@ -112,7 +112,7 @@ export const content = {
 
   // Contact
   contact: {
-    title: 'Kontaktoni Apex Agency',
+    title: 'Kontaktoni Behar Kabashi',
     description: 'Për oferta, bashkëpunime dhe informata teknike — jemi të gatshëm t\'ju ndihmojmë.',
     form: {
       name: 'Emri / Institucioni',
@@ -123,7 +123,7 @@ export const content = {
     },
     info: {
       phone: '+383 49 333 019',
-      email: 'beharkabashi22@gmail.com',
+      email: 'info@beharkabashi.com',
       location: 'Mitrovicë, Kosovë'
     }
   },

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Cookie Policy - Behar Kabashi",
-  description: "Cookie Policy for Behar Kabashi / Apex Agency web design services.",
+  description: "Cookie Policy for Behar Kabashi / Behar Kabashi web design services.",
 };
 
 export default function CookiePolicy() {
