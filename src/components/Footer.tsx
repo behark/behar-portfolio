@@ -100,6 +100,7 @@ export function Footer() {
                 <a href="/lavazh" className="text-blue-600 dark:text-blue-400 hover:underline mx-2">Lavazhe</a>
                 <a href="/berber" className="text-blue-600 dark:text-blue-400 hover:underline mx-2">Berberë &amp; sallone</a>
                 <a href="/restorant" className="text-blue-600 dark:text-blue-400 hover:underline mx-2">Restorante</a>
+                <a href="/rrjete-sociale" className="text-blue-600 dark:text-blue-400 hover:underline mx-2">Rrjete sociale</a>
             </div>
         </footer>
     );
