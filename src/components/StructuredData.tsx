@@ -1,78 +1,23 @@
-import { content } from '@/lib/content';
-import Script from 'next/script';
-
 export function StructuredData() {
-    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://yourdomain.com';
-    
-    const organizationSchema = {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": "Behar Kabashi - Web Design Profesional",
-        "description": "Web design profesional për bizneset lokale në Kosovë. Website-a moderne që sjellin rezultata reale.",
-        "url": siteUrl,
-        "telephone": content.contact.info.phone,
-        "email": content.contact.info.email,
-        "address": {
-            "@type": "PostalAddress",
-            "addressCountry": "XK",
-            "addressLocality": content.contact.info.location
-        },
-        "areaServed": {
-            "@type": "Country",
-            "name": "Kosovo"
-        },
-        "priceRange": "€250-€1000",
-        "image": `${siteUrl}/images/og/og-image.jpg`,
-        "sameAs": []
+    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.beharkabashi.com';
+    const offer = (name: string, price: string) => ({ '@type': 'Offer', name, price, priceCurrency: 'EUR' });
+
+    const business = {
+        '@context': 'https://schema.org',
+        '@type': 'ProfessionalService',
+        name: 'Apex Agency',
+        legalName: 'Behar Kabashi B.I.',
+        founder: { '@type': 'Person', name: 'Behar Kabashi' },
+        url: siteUrl,
+        telephone: '+38349333019',
+        email: 'info@beharkabashi.com',
+        address: { '@type': 'PostalAddress', streetAddress: 'Dëshmorët e Kombit 53', postalCode: '40000', addressLocality: 'Mitrovicë', addressCountry: 'XK' },
+        openingHours: 'Mo-Fr 09:00-18:00',
+        areaServed: { '@type': 'Country', name: 'Kosovo' },
+        priceRange: '€40-€180',
+        sameAs: ['https://www.facebook.com/apexdigitalagency0', 'https://www.instagram.com/apexagency.ks'],
+        makesOffer: [offer('Rrjete sociale, paketa mujore', '100'), offer('Vetëm Google, në muaj', '40'), offer('Faqe interneti, nga', '180')],
     };
 
-    const serviceSchema = {
-        "@context": "https://schema.org",
-        "@type": "Service",
-        "serviceType": "Web Design",
-        "provider": {
-            "@type": "LocalBusiness",
-            "name": "Behar Kabashi - Web Design Profesional"
-        },
-        "areaServed": {
-            "@type": "Country",
-            "name": "Kosovo"
-        },
-        "description": "Web design profesional për bizneset lokale. Website-a moderne që sjellin rezultata reale.",
-        "offers": [
-            {
-                "@type": "Offer",
-                "name": "STARTER",
-                "price": "250",
-                "priceCurrency": "EUR"
-            },
-            {
-                "@type": "Offer",
-                "name": "PROFESSIONAL",
-                "price": "500",
-                "priceCurrency": "EUR"
-            },
-            {
-                "@type": "Offer",
-                "name": "PREMIUM",
-                "price": "1000",
-                "priceCurrency": "EUR"
-            }
-        ]
-    };
-
-    return (
-        <>
-            <Script
-                id="organization-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-            />
-            <Script
-                id="service-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
-            />
-        </>
-    );
+    return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(business) }} />;
 }

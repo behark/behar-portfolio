@@ -1,14 +1,16 @@
 import type { Metadata } from "next";
+import { Bricolage_Grotesque } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
-import { BackToTop } from "@/components/BackToTop";
 import { ToastContainer } from "@/components/Toast";
 import { SkipToContent } from "@/components/SkipToContent";
 import { PageTransition } from "@/components/PageTransition";
 import { StructuredData } from "@/components/StructuredData";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import Script from "next/script";
+
+const apexFont = Bricolage_Grotesque({ subsets: ["latin", "latin-ext"], variable: "--font-apex", display: "swap" });
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ??
@@ -19,22 +21,22 @@ const ogImage = process.env.NEXT_PUBLIC_SITE_URL
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Behar Kabashi — Zhvillues Web & Automatizime | Kosovë",
-  description: "Agjenci profesionale e zhvillimit web dhe zgjidhjeve IT për institucione, komuna dhe biznese në Kosovë. Teknologji moderne, dorëzim i shpejtë.",
-  keywords: ["web development", "IT services", "Kosovo", "website", "institucione", "komuna", "Behar Kabashi", "zhvillim web"],
+  title: "Apex Agency | Rrjete sociale, Google dhe faqe interneti në Mitrovicë",
+  description: "Postime, stories dhe reels për Facebook dhe Instagram, profili në Google dhe faqe interneti për bizneset lokale. Dy postimet e para falas.",
+  keywords: ["Apex Agency", "rrjete sociale", "menaxhim Instagram", "menaxhim Facebook", "Google Business", "faqe interneti", "Mitrovicë", "Kosovë"],
   authors: [{ name: "Behar Kabashi" }],
   openGraph: {
-    title: "Behar Kabashi — Zhvillues Web & Automatizime | Kosovë",
-    description: "Agjenci profesionale e zhvillimit web dhe zgjidhjeve IT për institucione, komuna dhe biznese në Kosovë.",
+    title: "Apex Agency | Rrjete sociale, Google dhe faqe interneti në Mitrovicë",
+    description: "Postime, stories dhe reels për Facebook dhe Instagram, profili në Google dhe faqe interneti për bizneset lokale. Dy postimet e para falas.",
     type: "website",
     locale: "sq_AL",
-    siteName: "Behar Kabashi",
+    siteName: "Apex Agency",
     images: [
       {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: "Behar Kabashi — Zhvillues Web & Automatizime | Kosovë",
+        alt: "Apex Agency | Rrjete sociale, Google dhe faqe interneti në Mitrovicë",
       },
     ],
   },
@@ -44,8 +46,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Behar Kabashi — Zhvillues Web & Automatizime | Kosovë",
-    description: "Agjenci profesionale e zhvillimit web dhe zgjidhjeve IT për institucione, komuna dhe biznese në Kosovë.",
+    title: "Apex Agency | Rrjete sociale, Google dhe faqe interneti në Mitrovicë",
+    description: "Postime, stories dhe reels për Facebook dhe Instagram, profili në Google dhe faqe interneti për bizneset lokale. Dy postimet e para falas.",
     images: [
       ogImage
     ],
@@ -58,7 +60,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="sq" suppressHydrationWarning className="light">
+    <html lang="sq" suppressHydrationWarning className={`light ${apexFont.variable}`}>
       <body className="antialiased">
         <Script
           id="theme-script"
@@ -97,7 +99,6 @@ export default function RootLayout({
             {children}
           </PageTransition>
           <FloatingWhatsApp />
-          <BackToTop />
           <ToastContainer />
         </ThemeProvider>
       </body>
