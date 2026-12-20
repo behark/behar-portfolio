@@ -9,30 +9,30 @@ const WA = `https://wa.me/38349333019?text=${encodeURIComponent(
 )}`;
 
 const samples = [
-    { src: '/social/deutschpunkt-klasa.webp', client: 'DeutschPunkt', kind: 'Postim', w: 800, h: 1000 },
+    { src: '/social/diamond-festat.webp', client: 'Restaurant Diamond', kind: 'Postim', w: 800, h: 1000 },
+    { src: '/social/ura-peshk.webp', client: 'Restaurant Ura', kind: 'Postim', w: 800, h: 1000 },
+    { src: '/social/engy-a1.webp', client: 'ENGY', kind: 'Postim', w: 800, h: 1000 },
     { src: '/social/autoani-audi.webp', client: 'AUTO ANI', kind: 'Postim', w: 800, h: 1000 },
+    { src: '/social/deutschpunkt-klasa.webp', client: 'DeutschPunkt', kind: 'Postim', w: 800, h: 1000 },
     { src: '/social/medina-dhurata.webp', client: "Medina's Gift", kind: 'Postim', w: 800, h: 1000 },
-    { src: '/social/deutschpunkt-ore-prove.webp', client: 'DeutschPunkt', kind: 'Postim', w: 800, h: 1000 },
     { src: '/social/autoani-c220-story.webp', client: 'AUTO ANI', kind: 'Story', w: 800, h: 1422 },
-    { src: '/social/medina-porosit.webp', client: "Medina's Gift", kind: 'Story', w: 800, h: 1422 },
-    { src: '/social/deutschpunkt-femije.webp', client: 'DeutschPunkt', kind: 'Postim', w: 800, h: 1000 },
-    { src: '/social/autoani-ne-stok-story.webp', client: 'AUTO ANI', kind: 'Story', w: 800, h: 1422 },
     { src: '/social/deutschpunkt-a1.webp', client: 'DeutschPunkt', kind: 'Postim', w: 800, h: 1000 },
+    { src: '/social/medina-porosit.webp', client: "Medina's Gift", kind: 'Story', w: 800, h: 1422 },
 ];
 
 const packages = [
     {
-        name: 'Start',
-        price: '70€',
+        name: 'Paketa mujore',
+        price: '100€',
         note: 'në muaj',
-        items: ['8 postime të dizajnuara', '2 reels nga videot tuaja', '8 stories', 'Tekste në shqip', 'Instagram + Facebook', 'Raport i shkurtër çdo muaj'],
+        items: ['8 postime të dizajnuara', '8 stories', '2 reels nga videot tuaja', 'Tekste në shqip', 'Instagram + Facebook', 'Profili juaj në Google + QR për vlerësime', 'Raport i shkurtër çdo muaj'],
         highlight: true,
     },
     {
-        name: 'Rritje',
-        price: '120€',
+        name: 'Vetëm Google',
+        price: '40€',
         note: 'në muaj',
-        items: ['12 postime të dizajnuara', '4 reels', 'Stories', 'Reklama në Facebook/Instagram (buxheti i reklamës paguhet veç)', 'Raport çdo muaj'],
+        items: ['Profili në Google i rregulluar: orari, fotot, përshkrimi', 'Foto dhe postime të reja çdo muaj', 'QR kod që klientët t\'ju lënë vlerësim', 'Përgjigje në vlerësime'],
         highlight: false,
     },
 ];
@@ -67,7 +67,7 @@ export function SocialMediaLanding() {
                                 Telefono: 049 333 019
                             </a>
                         </div>
-                        <p className="mt-4 text-sm text-gray-500 dark:text-gray-400">Nga 70€ në muaj. Pa kontratë afatgjatë.</p>
+                        <p className="mt-4 text-sm text-gray-500 dark:text-gray-400">100€ në muaj. Pa kontratë afatgjatë.</p>
                     </div>
                 </section>
 
@@ -114,6 +114,9 @@ export function SocialMediaLanding() {
                                 </div>
                             ))}
                         </div>
+                        <p className="mt-6 text-center text-gray-700 dark:text-gray-300">
+                            Reklama në Facebook dhe Instagram: +50€ në muaj (buxheti i reklamës paguhet veç). Faqe interneti: nga 180€.
+                        </p>
                         <p className="mt-4 text-center text-sm text-gray-500 dark:text-gray-400">
                             Pagesa çdo muaj paraprakisht. Mund ta ndërprisni kur të doni.
                         </p>

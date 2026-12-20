@@ -134,7 +134,7 @@ export const content = {
     plans: [
       {
         name: 'BAZË',
-        price: '€200',
+        price: '€180',
         features: [
           'Faqe një-faqëshe, gati për 48 orë',
           'Profil Google Maps i rregulluar',
