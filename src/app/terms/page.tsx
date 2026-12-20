@@ -1,14 +1,16 @@
 import type { Metadata } from "next";
+import { Shell } from "@/components/apex/blocks";
+import s from "@/components/apex/apex.module.css";
 
 export const metadata: Metadata = {
-  title: "Terms of Service - Behar Kabashi",
+  title: "Terms of Service | Apex Agency",
   description: "Terms of Service for Behar Kabashi Web Design services.",
 };
 
 export default function TermsOfService() {
   return (
-    <main className="min-h-screen bg-white dark:bg-gray-900 py-16 px-4">
-      <div className="max-w-3xl mx-auto prose dark:prose-invert">
+    <Shell>
+      <div className={`prose ${s.legalText}`} lang="en">
         <h1 className="text-3xl font-bold mb-8">Terms of Service</h1>
         <p className="text-sm text-gray-500 dark:text-gray-400 mb-8">
           Last updated: February 13, 2026
@@ -98,6 +100,6 @@ export default function TermsOfService() {
           <li>Website: beharkabashi.com</li>
         </ul>
       </div>
-    </main>
+    </Shell>
   );
 }

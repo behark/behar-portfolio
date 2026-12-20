@@ -7,8 +7,9 @@ import s from './apex/apex.module.css';
 
 const items = [
     { href: '/rrjete-sociale', label: 'Rrjete sociale' },
-    { href: '/#punet', label: 'Punët tona' },
-    { href: '/#cmimet', label: 'Çmimet' },
+    { href: '/google', label: 'Google' },
+    { href: '/faqe-interneti', label: 'Faqe interneti' },
+    { href: '/punet', label: 'Punët tona' },
     { href: '/contact', label: 'Kontakt' },
 ];
 

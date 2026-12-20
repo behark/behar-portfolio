@@ -2,42 +2,39 @@ import type { Metadata } from 'next';
 import { IntlLanding } from '@/components/IntlLanding';
 
 export const metadata: Metadata = {
-    title: 'Behar Kabashi — Web Developer & Automation, Kosovo',
-    description:
-        'Websites with online booking for small businesses, plus automation with n8n, Python and the Claude/OpenAI APIs. Nine client sites live in Kosovo, Austria and Finland.',
-    alternates: { canonical: '/en' },
+    title: 'Websites for small businesses, from €180 | Apex Agency',
+    description: 'Websites for restaurants, taxis, salons and car dealers. Client sites in Austria, Finland, Montenegro and Kosovo.',
+    alternates: { canonical: '/en/', languages: { sq: '/', de: '/de/', en: '/en/' } },
 };
 
 export default function Page() {
     return (
         <IntlLanding
             locale="en"
-            title="Websites with online booking — live within a week"
-            subtitle="Customers book themselves and the confirmation goes out automatically by WhatsApp and email. I build sites that bring customers, not just sites that look good."
-            proof="Nine client sites live in Kosovo, Austria and Finland"
-            workTitle="Client work that is live today"
-            servicesTitle="What I do"
-            services={[
-                'Websites with online booking (slots, availability, confirmations)',
-                'Automatic WhatsApp and email confirmations (Twilio)',
-                'Automation: n8n, Python, webhooks, REST APIs',
-                'AI in real workflows: Claude and OpenAI APIs with strict output checks',
-                'Google Maps profile and local search',
-                'Hosting, maintenance and support after launch',
+            by="by Behar Kabashi"
+            title="Websites for small businesses"
+            lede="For restaurants, taxis, salons and car dealers. Customers find your prices, hours and location, and reach you with one tap."
+            cta="Message on WhatsApp"
+            msg="Hello! I am interested in a website. My business: "
+            workTitle="Sites you can open now"
+            factsTitle="What you get"
+            facts={[
+                { t: 'Made for phones', d: 'That is where most customers open your site, so we start there.' },
+                { t: 'WhatsApp and phone', d: 'Always on screen, no searching for the number.' },
+                { t: 'More than one language', d: 'German and English, for example, as on Luigi Taxi.' },
+                { t: 'Care after launch', d: 'Hosting is included for the first year, and we keep making changes for you.' },
             ]}
-            pricingTitle="Pricing"
-            pricing={[
-                '€200 — one-page site + Google Maps profile, ready in 48 hours',
-                '€700 — full site with online booking and automatic confirmation',
-                '€2,000+ — custom systems, dashboards, integrations',
-                '€30/hour — white-label work for agencies',
+            priceTitle="Prices"
+            prices={[
+                { name: 'Simple website', price: 'from €180', per: 'one time', text: 'One page with photos, services, hours, map and WhatsApp.' },
+                { name: 'With online booking', price: 'from €700', per: 'one time', text: 'Customers book by themselves and get a confirmation by email or WhatsApp.' },
+                { name: 'For agencies', price: '€30', per: 'per hour', text: 'Development and automation behind the scenes, under your name.' },
             ]}
-            aboutTitle="About me"
-            about="I am Behar Kabashi, a self-taught full-stack developer from Mitrovicë, Kosovo, with a registered business. I have been building since 2023 and also run eight Python services 24/7 on my own Linux server. Stack: Next.js, React, TypeScript, Node.js, PostgreSQL, Python. I work AI-assisted every day and test everything myself before it ships."
-            contactTitle="Contact"
-            contactLine="Tell me briefly what you need — you will get an answer the same day."
-            ctaWhatsApp="Message on WhatsApp"
-            ctaEmail="Send an email"
+            aboutTitle="Who you work with"
+            about={[
+                'I am Behar Kabashi from Mitrovica, Kosovo, with a registered business. I have been building websites since 2023, and you talk directly to me.',
+                'I also use AI tools in my work. I check every site myself before it goes live.',
+            ]}
         />
     );
 }

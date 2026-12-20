@@ -2,42 +2,39 @@ import type { Metadata } from 'next';
 import { IntlLanding } from '@/components/IntlLanding';
 
 export const metadata: Metadata = {
-    title: 'Behar Kabashi — Webentwicklung & Online-Buchungssysteme',
-    description:
-        'Websites mit Online-Buchung für kleine Unternehmen: Restaurants, Autowäsche, Friseure, Taxi. Neun Kundenseiten live in Kosovo, Österreich und Finnland.',
-    alternates: { canonical: '/de' },
+    title: 'Websites für kleine Unternehmen, ab 180 € | Apex Agency',
+    description: 'Websites für Restaurants, Taxis, Salons und Autohäuser. Kundenseiten in Österreich, Finnland, Montenegro und im Kosovo.',
+    alternates: { canonical: '/de/', languages: { sq: '/', de: '/de/', en: '/en/' } },
 };
 
 export default function Page() {
     return (
         <IntlLanding
             locale="de"
-            title="Websites mit Online-Buchung — fertig in einer Woche"
-            subtitle="Ihre Kunden buchen selbst, die Bestätigung geht automatisch per WhatsApp und E-Mail raus. Ich baue Websites, die Kunden bringen — nicht nur schön aussehen."
-            proof="Neun Kundenseiten live in Kosovo, Österreich und Finnland"
-            workTitle="Kundenprojekte, die heute live sind"
-            servicesTitle="Was ich mache"
-            services={[
-                'Websites mit Online-Buchung (Termine, Slots, Bestätigungen)',
-                'Automatische Bestätigungen per WhatsApp und E-Mail (Twilio)',
-                'Zweisprachige Seiten (DE/EN) für österreichische Kunden',
-                'Google-Maps-Profil und lokale Suche',
-                'Anbindung an APIs und bestehende Systeme',
-                'Wartung, Hosting und Support nach dem Launch',
+            by="von Behar Kabashi"
+            title="Websites für kleine Unternehmen"
+            lede="Für Restaurants, Taxis, Salons und Autohäuser. Ihre Kunden finden Preise, Öffnungszeiten und Standort und melden sich mit einem Klick."
+            cta="Auf WhatsApp schreiben"
+            msg="Guten Tag! Ich interessiere mich für eine Website. Mein Unternehmen: "
+            workTitle="Seiten, die Sie jetzt öffnen können"
+            factsTitle="Was Sie bekommen"
+            facts={[
+                { t: 'Für das Handy gemacht', d: 'Dort öffnen die meisten Kunden Ihre Seite, also beginnen wir dort.' },
+                { t: 'WhatsApp und Telefon', d: 'Immer sichtbar, ohne die Nummer zu suchen.' },
+                { t: 'Zweisprachig', d: 'Zum Beispiel Deutsch und Englisch, wie bei Luigi Taxi.' },
+                { t: 'Betreuung', d: 'Hosting im ersten Jahr inklusive. Änderungen machen wir auch nach dem Start.' },
             ]}
-            pricingTitle="Preise"
-            pricing={[
-                '200 € — einseitige Website + Google-Maps-Profil, in 48 Stunden',
-                '700 € — komplette Website mit Online-Buchung und automatischer Bestätigung',
-                'Ab 2.000 € — individuelle Systeme, Dashboards, Integrationen',
-                '30 €/Stunde — Zusammenarbeit mit Agenturen (White Label)',
+            priceTitle="Preise"
+            prices={[
+                { name: 'Einfache Website', price: 'ab 180 €', per: 'einmalig', text: 'Eine Seite mit Fotos, Leistungen, Öffnungszeiten, Karte und WhatsApp.' },
+                { name: 'Mit Online-Buchung', price: 'ab 700 €', per: 'einmalig', text: 'Kunden buchen selbst und bekommen eine Bestätigung per E-Mail oder WhatsApp.' },
+                { name: 'Für Agenturen', price: '30 €', per: 'pro Stunde', text: 'Umsetzung im Hintergrund, unter Ihrem Namen.' },
             ]}
-            aboutTitle="Über mich"
-            about="Ich bin Behar Kabashi, selbstständiger Full-Stack-Entwickler aus Mitrovica im Kosovo, registriertes Gewerbe. Ich baue seit 2023 und betreibe außerdem acht Python-Dienste rund um die Uhr auf meinem eigenen Linux-Server. Stack: Next.js, React, TypeScript, Node.js, PostgreSQL, Python. Ich arbeite täglich KI-gestützt und teste alles selbst, bevor es live geht."
-            contactTitle="Kontakt"
-            contactLine="Schreiben Sie mir kurz, worum es geht — Sie bekommen noch am selben Tag eine Antwort."
-            ctaWhatsApp="Auf WhatsApp schreiben"
-            ctaEmail="E-Mail senden"
+            aboutTitle="Wer dahinter steht"
+            about={[
+                'Ich bin Behar Kabashi aus Mitrovica im Kosovo, mit eingetragenem Gewerbe. Seit 2023 baue ich Websites. Sie sprechen direkt mit mir, auf Deutsch oder Englisch.',
+                'Bei der Arbeit nutze ich auch KI-Werkzeuge. Jede Seite prüfe ich selbst, bevor sie online geht.',
+            ]}
         />
     );
 }

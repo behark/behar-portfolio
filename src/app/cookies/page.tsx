@@ -1,14 +1,16 @@
 import type { Metadata } from "next";
+import { Shell } from "@/components/apex/blocks";
+import s from "@/components/apex/apex.module.css";
 
 export const metadata: Metadata = {
-  title: "Cookie Policy - Behar Kabashi",
-  description: "Cookie Policy for Behar Kabashi / Behar Kabashi web design services.",
+  title: "Cookie Policy | Apex Agency",
+  description: "Cookie Policy for Apex Agency, Behar Kabashi B.I..",
 };
 
 export default function CookiePolicy() {
   return (
-    <main className="min-h-screen bg-white dark:bg-gray-900 py-16 px-4">
-      <div className="max-w-3xl mx-auto prose dark:prose-invert">
+    <Shell>
+      <div className={`prose ${s.legalText}`} lang="en">
         <h1 className="text-3xl font-bold mb-8">Cookie Policy</h1>
         <p className="text-sm text-gray-500 dark:text-gray-400 mb-8">
           Last updated: May 16, 2026
@@ -26,7 +28,6 @@ export default function CookiePolicy() {
         <ul>
           <li><strong>Essential cookies:</strong> Required for the website to function correctly. These cannot be disabled.</li>
           <li><strong>Analytics cookies:</strong> Help us understand how visitors interact with our website (e.g., pages visited, time spent). Data is anonymous.</li>
-          <li><strong>Preference cookies:</strong> Remember your settings such as dark/light mode.</li>
         </ul>
 
         <h2>3. Third-Party Cookies</h2>
@@ -72,6 +73,6 @@ export default function CookiePolicy() {
           <li>Website: beharkabashi.com</li>
         </ul>
       </div>
-    </main>
+    </Shell>
   );
 }

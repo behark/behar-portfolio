@@ -1,5 +1,7 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
+/* the site is always light; "dark:" never follows the phone setting */
+@custom-variant dark (&:where(.dark, .dark *));
 
 :root {
   --accent: #2563eb;

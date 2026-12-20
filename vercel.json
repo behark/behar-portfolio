@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/portfolio{/}?", "destination": "/punet/", "permanent": true },
+    { "source": "/tools{/}?", "destination": "/", "permanent": true },
+    { "source": "/car-sniper{/}?", "destination": "/", "permanent": true },
+    { "source": "/lead-generator{/}?", "destination": "/", "permanent": true },
+    { "source": "/pine-scripts{/}?", "destination": "/", "permanent": true },
+    { "source": "/trading-dashboard{/}?", "destination": "/", "permanent": true }
+  ]
+}

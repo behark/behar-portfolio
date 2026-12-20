@@ -19,6 +19,8 @@ export function Footer() {
                     <h2>Shërbimet</h2>
                     <ul>
                         <li><Link href="/rrjete-sociale">Rrjete sociale</Link></li>
+                        <li><Link href="/google">Profili në Google</Link></li>
+                        <li><Link href="/faqe-interneti">Faqe interneti</Link></li>
                         <li><Link href="/restorant">Faqe për restorante</Link></li>
                         <li><Link href="/berber">Faqe për berberë dhe sallone</Link></li>
                         <li><Link href="/lavazh">Faqe për lavazhe</Link></li>
@@ -27,11 +29,11 @@ export function Footer() {
                 <div>
                     <h2>Apex Agency</h2>
                     <ul>
-                        <li><Link href="/portfolio">Projektet</Link></li>
+                        <li><Link href="/punet">Punët tona</Link></li>
                         <li><Link href="/about">Rreth nesh</Link></li>
                         <li><Link href="/contact">Kontakt</Link></li>
-                        <li><a href="/de" hrefLang="de">Deutsch</a></li>
-                        <li><a href="/en" hrefLang="en">English</a></li>
+                        <li><Link href="/de" hrefLang="de">Deutsch</Link></li>
+                        <li><Link href="/en" hrefLang="en">English</Link></li>
                     </ul>
                 </div>
                 <div>
